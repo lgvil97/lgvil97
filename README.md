@@ -17,7 +17,7 @@ A Deep Agents/LangGraph supervisor delegates to a data expert that queries domai
 It runs as a Databricks App on the client's Azure Databricks: a React UI streams each agent's steps, charts the results and exports them to Excel or PDF, backed by Lakebase memory and MLflow tracing. I load-tested it with k6 and release it through a spec-driven process with CI quality gates.
 
 ```mermaid
-%%{init: {"theme": "base", "themeVariables": {"primaryColor": "#152C55", "primaryTextColor": "#EAF2FF", "primaryBorderColor": "#4EA8FF", "lineColor": "#4EA8FF", "secondaryColor": "#0B1B3A", "tertiaryColor": "#0B1B3A", "clusterBkg": "#0B1B3A", "clusterBorder": "#2C5DB8", "titleColor": "#EAF2FF", "edgeLabelBackground": "#0B1B3A"}}}%%
+%%{init: {"theme": "base", "themeVariables": {"primaryColor": "#1D1D22", "primaryTextColor": "#FFFFFF", "primaryBorderColor": "#FF5D4D", "lineColor": "#FF5D4D", "secondaryColor": "#101013", "tertiaryColor": "#101013", "clusterBkg": "#101013", "clusterBorder": "#4A4A54", "titleColor": "#FFFFFF", "edgeLabelBackground": "#101013"}}}%%
 flowchart TB
     UI["React app on Databricks Apps<br/>streamed steps · charts · Excel/PDF"] --> GIN["Input guardrails<br/>prompt injection · PII · HR privacy"]
     GIN --> SUP["Supervisor<br/>Deep Agents · LangGraph<br/>tiered Claude/GPT routing"]
